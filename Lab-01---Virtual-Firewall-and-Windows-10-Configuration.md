@@ -14,3 +14,4 @@ What makes up a web interface and do they sometimes have gui or not.
 What is DHCP and why was it not configured.
 
 ## Network architecture structure
+![](![image](https://user-images.githubusercontent.com/89802550/191610068-bd26f9ce-3a8e-4686-84f0-e28e2d2de62f.png))
