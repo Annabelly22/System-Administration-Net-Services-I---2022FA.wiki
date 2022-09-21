@@ -56,6 +56,7 @@ Adjusting the firewall settings will correct this. This can be done by navigatin
 * RFC1918 Networks:  Uncheck "Block private networks from entering via WAN"
 
 
-## Network architecture structure
-![](![image](https://user-images.githubusercontent.com/89802550/191610068-bd26f9ce-3a8e-4686-84f0-e28e2d2de62f.png))
+## Network Architecture
+![image](https://user-images.githubusercontent.com/89802550/191619077-498ac13f-159b-4249-8248-250b25286875.png)
+
 
