@@ -1,8 +1,8 @@
 # Building an Enterprise Network
 Goals:
 * Become familiar with your lab environment
-* Configure your own firewall that separates your student local area network from the other students in the class (SYS255-WAN)
-* Configure a single Windows 10 Workstation to communicate with the Internet
+* Configure your own firewall that separates your student local area network from other networks
+* Configure a single Windows 10 Workstation to connect to the Internet
 
 ## Creating/Configuring the Firewall
 The [Pfsense](https://www.pfsense.org) will provide a firewall routing services between a Local Area Network and Wide Area Network in the network environment.
