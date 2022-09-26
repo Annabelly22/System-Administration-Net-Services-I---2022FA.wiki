@@ -1,7 +1,9 @@
-# This lab deals with the configuring of an operating system called CentOS.
-
+# This lab deals with the configuring of the CentOS Operating System.
+ Running nmtui
 Virtual Machine in your vsphere environment, & configure the network so that it is using your internal LAN segment.
-We setup a hostname and IP address through the use of the nmtui application.
+We setup a hostname and IP address through the use of the nmtui application. This needs to be done as a system administrator. After navigating to the terminal, the following command installs the nmtui tool:
+
+_# yum install NetworkManager-tui_
 
 ## Added a privileged user
 Added a named user who is a member of the wheel group (Linux’s local admin group on Centos) with the use of useradd command
