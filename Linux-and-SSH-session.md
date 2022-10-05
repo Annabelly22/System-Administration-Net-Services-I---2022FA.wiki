@@ -16,7 +16,7 @@ Added A and PTR records for dhcp01 to the DNS configuration on ad01 which is the
 
 SSH Session
 Connected remotely to linux systems via SSH (Secure Shell).  
-command-ssh annabel@dhcp01-annabel
+command-_ssh annabel@dhcp01-annabel_
 
 ## Linux commands
 Practiced various linux commands in the powershell
