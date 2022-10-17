@@ -22,15 +22,9 @@ _passwd Username_
 By default Linux has a user group called the “wheel” group while automatically grants sudo privileges. Adding a user to this group grants sudo privileges to a user. This can be done with the command:<br>
 _usermod –aG wheel UserName_
 
-
-## Adding A and PTR to the domain
-Added A and PTR records for dhcp01 to the DNS configuration on ad01 which is the domain server that hosts the DNS manager.
-
-**SSH Session** Connected remotely to linux systems via SSH (Secure Shell).
-command-ssh annabel@dhcp01-annabel
-
 ### Network Testing by SSH
-We tested the network by pinging outside the WAN and the other systems on the LAN. We can also at this point remotely access our system from the Systems Administrators with the use of SSH sessions or Putty. This can be done with the following command:<br>
+We tested the network by pinging outside the WAN and the other systems on the LAN. We can also at this point remotely access our system from the Systems Administrators with the use of SSH sessions or Putty. When you login via SSH or locally, you are in the logged-in users home directory (~) This can be done with the following command:<br>
+
 _ssh annabel@dhcp01-annabel_
 
 ## Linux commands
