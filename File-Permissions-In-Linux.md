@@ -19,8 +19,8 @@ To create a new group, use the groupadd command. Type the following command:
 _groupadd 'group name'_
 
 You can use the usermod command to add a user to a group of your choice. To check priviledges of the current user or group the following command which lists the contents of the /root directory can be run:<br>
+
 _sudo ls -la /root_
 
-### Adding Groups
 
-### Adding Directories
+### Creating/Adding Directories
