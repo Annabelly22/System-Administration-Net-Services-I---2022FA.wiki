@@ -14,11 +14,12 @@ useradd [options] username
 The user will be able to change their password with the passwd command. They will have to enter their current password and then their new password to create a new one.
 
 ### Creating Groups
-To create a new group, use the groupadd command.
-Type the following command:
-groupadd 'group name'
+To create a new group, use the groupadd command. Type the following command:
 
-You can use the usermod command to add a user to a group of your choice.
+_groupadd 'group name'_
+
+You can use the usermod command to add a user to a group of your choice. To check priviledges of the current user or group the following command which lists the contents of the /root directory can be run:<br>
+_sudo ls -la /root_
 
 ### Adding Groups
 
